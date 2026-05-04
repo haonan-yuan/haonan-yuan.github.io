@@ -1,16 +1,16 @@
 1:"$Sreact.fragment"
-3:I[3719,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-601f18380fd63817.js"],"ThemeProvider"]
-4:I[310,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-601f18380fd63817.js"],"LocaleProvider"]
-5:I[4574,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-601f18380fd63817.js"],"default"]
+3:I[3719,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-7c8a7326cdce2a28.js"],"ThemeProvider"]
+4:I[310,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-7c8a7326cdce2a28.js"],"LocaleProvider"]
+5:I[4574,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-7c8a7326cdce2a28.js"],"default"]
 6:I[7555,[],""]
 7:I[1295,[],""]
-8:I[2548,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-601f18380fd63817.js"],"default"]
+8:I[2548,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-7c8a7326cdce2a28.js"],"default"]
 a:I[9665,[],"MetadataBoundary"]
 c:I[9665,[],"OutletBoundary"]
 f:I[4911,[],"AsyncMetadataOutlet"]
 11:I[9665,[],"ViewportBoundary"]
 13:I[6614,[],""]
-:HL["/_next/static/css/c73c7c523fdbd51d.css","style"]
+:HL["/_next/static/css/67f44238477bd4f7.css","style"]
 2:T591,
     try {
       const cfg = {"enabled":true,"locales":["zh","en"],"defaultLocale":"en","mode":"fixed","fixedLocale":"en","persist":true,"switcher":true,"labels":{"zh":"中文","en":"English"}};
@@ -55,132 +55,72 @@ f:I[4911,[],"AsyncMetadataOutlet"]
       root.lang = 'en';
       root.setAttribute('data-locale', 'en');
     }
-  0:{"P":null,"b":"6dDVqGMKIWqWNV3hE_hhM","p":"","c":["","cv",""],"i":false,"f":[[["",{"children":[["slug","cv","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c73c7c523fdbd51d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","link",null,{"rel":"dns-prefetch","href":"https://jialeliu.com"}],["$","link",null,{"rel":"preconnect","href":"https://jialeliu.com","crossOrigin":""}],["$","link",null,{"rel":"preload","as":"font","type":"font/woff2","href":"https://jialeliu.com/fonts/georgiab.woff2","crossOrigin":""}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              try {\n                const theme = localStorage.getItem('theme-storage');\n                const parsed = theme ? JSON.parse(theme) : null;\n                const setting = parsed?.state?.theme || 'system';\n                const prefersDark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;\n                const effective = setting === 'dark' ? 'dark' : (setting === 'light' ? 'light' : (prefersDark ? 'dark' : 'light'));\n                var root = document.documentElement;\n                root.classList.add(effective);\n                root.setAttribute('data-theme', effective);\n              } catch (e) {\n                var root = document.documentElement;\n                root.classList.add('light');\n                root.setAttribute('data-theme', 'light');\n              }\n            "}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"font-sans antialiased","children":["$","$L3",null,{"children":["$","$L4",null,{"config":{"enabled":true,"locales":["zh","en"],"defaultLocale":"en","mode":"fixed","fixedLocale":"en","persist":true,"switcher":true,"labels":{"zh":"中文","en":"English"}},"children":[["$","$L5",null,{"items":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Projects","type":"page","target":"projects","href":"/projects"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"Services","type":"page","target":"services","href":"/services"},{"title":"CV","type":"page","target":"cv","href":"/cv"}],"siteTitle":"Haonan Yuan","enableOnePageMode":false,"i18n":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:config","itemsByLocale":{"zh":[{"title":"关于我","type":"page","target":"about","href":"/"},{"title":"论文","type":"page","target":"publications","href":"/publications"},{"title":"项目","type":"page","target":"projects","href":"/projects"},{"title":"奖项","type":"page","target":"awards","href":"/awards"},{"title":"服务","type":"page","target":"services","href":"/services"},{"title":"简历","type":"page","target":"cv","href":"/cv"}],"en":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Projects","type":"page","target":"projects","href":"/projects"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"Services","type":"page","target":"services","href":"/services"},{"title":"CV","type":"page","target":"cv","href":"/cv"}]},"siteTitleByLocale":{"zh":"袁昊男","en":"Haonan Yuan"}}],["$","main",null,{"className":"min-h-screen pt-16 lg:pt-20","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L8",null,{"lastUpdated":"May 4, 2026","lastUpdatedByLocale":{"zh":"2026年5月4日","en":"May 4, 2026"},"defaultLocale":"en"}]]}]}]}]]}]]}],{"children":[["slug","cv","d"],["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L9",["$","$La",null,{"children":"$Lb"}],null,["$","$Lc",null,{"children":["$Ld","$Le",["$","$Lf",null,{"promise":"$@10"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","RD-rkLk_OZlsD6HySYfFm",{"children":[["$","$L11",null,{"children":"$L12"}],null]}],null]}],false]],"m":"$undefined","G":["$13","$undefined"],"s":false,"S":true}
+  0:{"P":null,"b":"NDAHuO1rs3rNg9UqnM3Bp","p":"","c":["","cv",""],"i":false,"f":[[["",{"children":[["slug","cv","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/67f44238477bd4f7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","link",null,{"rel":"dns-prefetch","href":"https://jialeliu.com"}],["$","link",null,{"rel":"preconnect","href":"https://jialeliu.com","crossOrigin":""}],["$","link",null,{"rel":"preload","as":"font","type":"font/woff2","href":"https://jialeliu.com/fonts/georgiab.woff2","crossOrigin":""}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              try {\n                const theme = localStorage.getItem('theme-storage');\n                const parsed = theme ? JSON.parse(theme) : null;\n                const setting = parsed?.state?.theme || 'system';\n                const prefersDark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;\n                const effective = setting === 'dark' ? 'dark' : (setting === 'light' ? 'light' : (prefersDark ? 'dark' : 'light'));\n                var root = document.documentElement;\n                root.classList.add(effective);\n                root.setAttribute('data-theme', effective);\n              } catch (e) {\n                var root = document.documentElement;\n                root.classList.add('light');\n                root.setAttribute('data-theme', 'light');\n              }\n            "}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"font-sans antialiased","children":["$","$L3",null,{"children":["$","$L4",null,{"config":{"enabled":true,"locales":["zh","en"],"defaultLocale":"en","mode":"fixed","fixedLocale":"en","persist":true,"switcher":true,"labels":{"zh":"中文","en":"English"}},"children":[["$","$L5",null,{"items":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Projects","type":"page","target":"projects","href":"/projects"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"Services","type":"page","target":"services","href":"/services"},{"title":"CV","type":"page","target":"cv","href":"/cv"}],"siteTitle":"Haonan Yuan","enableOnePageMode":false,"i18n":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:config","itemsByLocale":{"zh":[{"title":"关于我","type":"page","target":"about","href":"/"},{"title":"论文","type":"page","target":"publications","href":"/publications"},{"title":"项目","type":"page","target":"projects","href":"/projects"},{"title":"奖项","type":"page","target":"awards","href":"/awards"},{"title":"服务","type":"page","target":"services","href":"/services"},{"title":"简历","type":"page","target":"cv","href":"/cv"}],"en":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Projects","type":"page","target":"projects","href":"/projects"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"Services","type":"page","target":"services","href":"/services"},{"title":"CV","type":"page","target":"cv","href":"/cv"}]},"siteTitleByLocale":{"zh":"袁昊男","en":"Haonan Yuan"}}],["$","main",null,{"className":"min-h-screen pt-16 lg:pt-20","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L8",null,{"lastUpdated":"May 5, 2026","lastUpdatedByLocale":{"zh":"2026年5月5日","en":"May 5, 2026"},"defaultLocale":"en"}]]}]}]}]]}]]}],{"children":[["slug","cv","d"],["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L9",["$","$La",null,{"children":"$Lb"}],null,["$","$Lc",null,{"children":["$Ld","$Le",["$","$Lf",null,{"promise":"$@10"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","MWOT1yjA01uMk6JtuCfn9",{"children":[["$","$L11",null,{"children":"$L12"}],null]}],null]}],false]],"m":"$undefined","G":["$13","$undefined"],"s":false,"S":true}
 14:"$Sreact.suspense"
 15:I[4911,[],"AsyncMetadata"]
-17:I[2382,["461","static/chunks/461-a9a5d7b05a71d978.js","696","static/chunks/696-a74fc3cd463c5b9e.js","582","static/chunks/582-1d9577e01820c362.js","182","static/chunks/app/%5Bslug%5D/page-6ce1779bfe66c016.js"],"default"]
+17:I[2382,["461","static/chunks/461-a9a5d7b05a71d978.js","992","static/chunks/992-2b4c330401d1e823.js","582","static/chunks/582-99e5bc4b6f8e3423.js","182","static/chunks/app/%5Bslug%5D/page-cb4854d9b966e1d8.js"],"default"]
 b:["$","$14",null,{"fallback":null,"children":["$","$L15",null,{"promise":"$@16"}]}]
-18:T1eef,## 个人简介
+18:Taf3,**袁昊男**，北京航空航天大学*计算机学院*博士研究生，即将毕业，导师为**李建欣 教授**和**孙庆赟 副教授**，同时隶属于*沈元学院*。此前，他在*电子科技大学*获得软件工程工学学士学位。他的研究主要围绕图机器学习、图基础模型，以及图数据上的大语言模型与智能体展开，并关注相关技术在社交网络分析、网络安全等真实场景中的应用。他已在 TPAMI、ICML、NeurIPS、ICLR、WWW、AAAI 等国际重要期刊和会议发表论文。
 
-**袁昊男**，北京航空航天大学计算机学院、沈元学院博士研究生。研究方向包括**图表示学习**、**图基础模型**、**关联数据大模型与智能体**。
-
-- **邮箱：** yuanhn@buaa.edu.cn
-- **个人主页：** [yuan-haonan.com](https://yuan-haonan.com)
-- **GitHub：** [haonan-yuan](https://github.com/haonan-yuan)
+- **邮箱：** [yuanhn@buaa.edu.cn](mailto:yuanhn@buaa.edu.cn)
+- **个人主页：** [https://yuan-haonan.com](https://yuan-haonan.com)
+- **GitHub：** [https://github.com/haonan-yuan](https://github.com/haonan-yuan)
 
 ## 教育背景
 
-**北京航空航天大学**，计算机软件与理论，博士，*2022.09 - 2026.06*
-
-- 计算机学院、沈元学院（高等理工学院）
-- 导师：李建欣教授；副导师：孙庆赟副教授
+**北京航空航天大学**，*2022.09 - 2026.06*
+- 博士，计算机软件与理论
+- 计算机学院、沈元学院
+- 导师：李建欣 教授、孙庆赟 副教授
+- 入选教育部“基础学科拔尖学生培养计划”
 - 学位论文：面向动态开放环境的图表示学习方法研究
-- 教育部“基础学科拔尖学生培养计划”
 
-**电子科技大学**，软件工程，本科，*2018.09 - 2022.06*
 
-- 教育部“卓越工程师培养计划”
-- 学位论文：拓扑不均衡的图神经网络节点分类算法研究
-- 获校级优秀本科毕业论文
+**电子科技大学**，*2018.09 - 2022.06*
+- 工学学士，软件工程
+- 入选教育部“卓越工程师教育培养计划”
+- 学位论文：拓扑不均衡图神经网络节点半监督分类算法研究
 
-## 研究方向
-
-- 图表示学习
-- 图基础模型
-- 面向图数据的大语言模型与智能体
-- 动态图学习与分布外泛化
-- 鲁棒、隐私保护与高效图学习
-
-## 代表性论文
-
-- **Haonan Yuan**, Qingyun Sun, Xingcheng Fu, Ziwei Zhang, Cheng Ji, Hao Peng, Jianxin Li. Environment-Aware Dynamic Graph Learning for Out-of-Distribution Generalization. **NeurIPS 2023**.
-- **Haonan Yuan**, Qingyun Sun, Xingcheng Fu, Cheng Ji, Jianxin Li. Dynamic Graph Information Bottleneck. **WWW 2024**.
-- **Haonan Yuan**, Qingyun Sun, Zhaonan Wang, Xingcheng Fu, Cheng Ji, Yongjian Wang, Bo Jin, Jianxin Li. DG-Mamba: Robust and Efficient Dynamic Graph Structure Learning with Selective State Space Models. **AAAI 2025**.
-- **Haonan Yuan**, Qingyun Sun, Junhua Shi, Xingcheng Fu, Bryan Hooi, Jianxin Li, Philip S. Yu. How Much Can Transfer? BRIDGE: Bounded Multi-Domain Graph Foundation Model with Generalization Guarantees. **ICML 2025**.
-- **Haonan Yuan**, Qingyun Sun, Junhua Shi, Xingcheng Fu, Bryan Hooi, Jianxin Li, Philip S. Yu. GRAVER: Generative Graph Vocabularies for Robust Graph Foundation Models Fine-Tuning. **NeurIPS 2025**.
-- **Haonan Yuan**, Qingyun Sun, Jiacheng Tao, Xingcheng Fu, Jianxin Li. RAG-GFM: Overcoming In-Memory Bottlenecks in Graph Foundation Models via Retrieval-Augmented Generation. **WWW 2026**.
-- Jiawen Qin, **Haonan Yuan**（共一）, Qingyun Sun, Lyujin Xu, Jiaqi Yuan, Pengfeng Huang, Zhaonan Wang, Xingcheng Fu, Hao Peng, Jianxin Li, Philip S. Yu. IGL-Bench: Establishing the Comprehensive Benchmark for Imbalanced Graph Learning. **ICLR 2025 Spotlight**.
-
-## 投稿论文
-
-- **Haonan Yuan**, Qingyun Sun, Junhua Shi, Mingjun Liu, Jiaqi Yuan, Ziwei Zhang, Xingcheng Fu, Jianxin Li. Retrieving Minimal and Sufficient Reasoning Subgraphs with Graph Foundation Models for Path-Aware GraphRAG. **KDD 2026**.
-- **Haonan Yuan**, Qingyun Sun, Junhua Shi, Xingcheng Fu, Jianxin Li. Decoupled and Divergence-Conditioned Prompt for Multi-Domain Dynamic Graph Foundation Models. **IEEE TPAMI**.
-- Qingyun Sun, **Haonan Yuan**（学生一作）, Jiaqi Yuan, Xingcheng Fu, Hao Peng, Jianxin Li, Philip S. Yu. Learning on Imbalanced Graph with Topology-Aware Pretraining and Dual Prompt Fine-Tuning. **IEEE TKDE**，大修。
-- Qingyun Sun, **Haonan Yuan**（学生一作）, Yi Huang, Ziwei Zhang, Xingcheng Fu, Ruijie Wang, Haoyi Zhou, Jia Wu, Jianxin Li, Philip S. Yu. A Survey on Foundation Models for Structured Data: Tabular, Time Series, and Graphs. **IEEE TKDE**.
 
 ## 科研项目
 
-**国自然青年学生基础研究项目**，面向复杂图数据的图基础模型研究，*2024.05 - 至今*
+**国家自然科学基金青年学生基础研究项目**，*2024.05 - 至今*
+- 面向复杂图数据的通用图基础模型研究
+- 负责人
 
-- 角色：主持
-- 内容：研究面向复杂图数据的通用图基础模型，重点突破跨尺度结构语义保持、因果共性模式推理与跨领域任务泛化问题。
-- 成果：依托项目发表 CCF-A 类论文 10 篇，研发图基础模型全栈开发套件 PyGFM，并在 KDD、IJCAI 等国际会议组织主题论坛与讲习班。
+**北京航空航天大学博士生卓越学术基金**，*2025.05 - 2026.05*
+- 动态图鲁棒表示学习方法研究
+- 负责人
 
-**北航博士生卓越学术基金**，动态图鲁棒表示学习方法研究，*2025.05 - 2026.05*
+**国家自然科学基金联合基金重点项目**，*2025.11 - 至今*
+- 网络空间行为大数据的关键结构辨识与长序预测方法
+- 科研骨干
 
-- 角色：主持
-- 内容：研究信息瓶颈约束的鲁棒表示理论、动态环境感知的分布外泛化方法以及时空结构高效优化方法。
-- 成果：依托项目发表 CCF-A 类论文 4 篇，项目结题考核获评优秀。
+**PyGFM 开源项目**，*2025.10 - 至今*
+- 面向图基础模型的全栈工具套件
+- 学生负责人
 
-**国自然联合重点基金**，网络行为大数据的关键结构辨识与长序预测方法，*2025.11 - 至今*
-
-- 角色：科研骨干
-- 内容：面向网络行为大数据，研究异质关联融合、关键结构辨识与长序列预测方法。
-- 本人承担：负责多源异构行为图建模、高阶关联表征学习与关键子结构检索算法。
-
-**国际学术社区开源项目**，图基础模型全栈开发套件 PyGFM，*2025.10 - 至今*
-
-- 角色：学生组长
-- 内容：建设面向图基础模型研究、开发、评测与部署的全栈开发套件。
-- 成果：项目主页 [pygfm.com](https://pygfm.com)，开源至 GitHub 与 PyPI，支持一键部署。
-
-**中央网信办 CNCERT 项目**，网络群组结构挖掘及关联分析技术研究，*2023.12 - 2024.12*
-
-- 角色：学生组长
-- 内容：面向主流社交平台，研究群组识别、结构还原、关键节点挖掘与角色属性评估方法。
-- 成果：系统部署至国家中心与 31 个省级分中心，形成专报 2 份并获领导批示。
-
-**中央网信办 CNCERT 项目**，海量离散语料事件发现技术研究，*2024.09 - 2025.09*
-
-- 角色：学生组长
-- 内容：研究事件核心要素提取、事件判定与识别匹配方法，提升稀疏数据中的事件发现与抽取能力。
-- 成果：系统部署至国家中心与 31 个省级分中心，日均流式处理离散语料约 40 亿条；获具名感谢信。
-
-**科技创新 2030 重大项目**，人工智能科学计算共性平台，*2023.03 - 2026.05*
-
-- 角色：参与
-- 内容：面向科学智能计算共性平台建设，研究科学智算通用范式与工具组件集成方法。
-- 本人承担：负责图算子相关组件适配与集成验证，参与项目申请与秘书处管理。
-
-## 发明专利
-
-- 一种基于关联分析的社交网络传播主干结构发现方法，**CN202311073476.3**。
-- 一种基于用户行为图的跨平台社交关联推断方法及装置，学生第一，受理中。
-- 一种基于用户行为序列的海量稀疏语料高效事件检测方法及装置，学生第一，受理中。
-- 一种面向智能问答系统的知识图谱证据子图检索方法，学生第一，受理中。
-- 一种面向城市时空计算的多域动态关系建模与跨场景预测方法，学生第一，受理中。
-- 一种语义结构双模态检索增强的大规模图知识表征与推理方法，学生第一，受理中。
-- 一种基于联邦图基础模型的医疗数据隐私保护方法及装置，学生第一，受理中。
 
 ## 荣誉奖励
 
-- 北京航空航天大学“沈元奖章”（全校 10 人，北航学生最高荣誉），*2025.12*
-- 教育部博士研究生国家奖学金，*2025.12*
+- 沈元奖章（北航学生最高荣誉，全校每年 10 人），*2025.12*
+- 博士研究生国家奖学金，*2025.12*
 - 中国青年科技创新“揭榜挂帅”擂台赛全国总决赛一等奖，*2025.12*
 - ICLR 2025 Spotlight Paper（Top 3.26%），*2025.05*
-- AAAI 2025 学生奖学金（全球 200 人），*2025.03*
-- WWW 2023 Spotlight Paper（Graph Track 唯一），*2023.05*
-- CIKM 2022 最佳论文提名奖（6 / 1180，本科学位论文），*2022.09*
-- 北京航空航天大学博士生新生奖学金（直博组共 3 人），*2022.09*
+- AAAI 2025 Student Scholarship（全球 200 名学生），*2025.03*
+- WWW 2023 Spotlight Paper（Graph Track 唯一 Spotlight Paper），*2023.05*
+- CIKM 2022 最佳论文提名奖（6/1180），*2022.09*
+- 北京航空航天大学博士生新生奖学金，*2022.09*
+
 
 ## 学术服务
 
-- 中国计算机学会（CCF）北航学生分会主席，*2024.05 - 2026.05*
-- 中国计算机学会（CCF）北航学生分会候任主席，*2022.12 - 2024.05*
+- CCF 北航学生分会主席，*2024.05 - 2026.05*
+- CCF 北航学生分会候任主席，*2022.12 - 2024.05*
 - ACM China Chengdu Chapter 执行委员，*2020.09 - 2022.06*
-- 国际会议领域主席：ICLR、IJCNN
-- 国际会议审稿人：ICML、NeurIPS、ICLR、KDD、WWW、AAAI、IJCAI、ACM MM、ICASSP
-- 国际期刊审稿人：IEEE TKDE、IEEE TNNLS、IEEE TIST
+- 领域主席：ICLR、IJCNN
+- 会议审稿人：ICML、NeurIPS、ICLR、KDD、WWW、AAAI、IJCAI、ACM MM、ICASSP
+- 期刊审稿人：IEEE TKDE、IEEE TNNLS、IEEE TIST
 19:Tc5f,**Haonan Yuan** is a final-month Ph.D. candidate in the *School of Computer Science and Engineering* at *Beihang University*, advised by **Prof. Jianxin Li** and **Prof. Qingyun Sun**, and is also affiliated with *Shenyuan Honors College*. Prior to this, he received his B.Eng. degree in Software Engineering from the *University of Electronic Science and Technology of China*. His research explores graph machine learning, graph foundation models, and graph-oriented LLMs and agents, with applications to social network analysis, cybersecurity, and other real-world scenarios. He has published papers in leading international venues, including TPAMI, ICML, NeurIPS, ICLR, WWW, and AAAI.
 
 - **Email:** [yuanhn@buaa.edu.cn](mailto:yuanhn@buaa.edu.cn)
