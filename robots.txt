@@ -1,5 +1,0 @@
-User-Agent: *
-Allow: /
-
-Host: https://yuan-haonan.com
-Sitemap: https://yuan-haonan.com/sitemap.xml
